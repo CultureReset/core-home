@@ -1,11 +1,19 @@
-CultureReset fork of `home-assistant/core <https://github.com/home-assistant/core>`__. Open source home automation that puts local control and privacy first.
+About this copy (CultureReset)
+==============================
+
+This is CultureReset's fork of `home-assistant/core <https://github.com/home-assistant/core>`__. Open source home automation that puts local control and privacy first.
 
 - **Why it is here:** Saved for reference.
 - **Does anything run from it:** No.
-- **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-- **License:** Apache-2.0, from upstream. For updates and issues, use `upstream <https://github.com/home-assistant/core>`__.
+- **License:** Apache-2.0, from upstream.
 
-The upstream README follows unchanged.
+**What this fork changes.** Compared with upstream ``dev`` (checked 2026-12-07), the default branch ``dev`` has 1 CultureReset commit and is 10534 upstream commits behind.
+That commit is ``b597f87`` (2026-11-11), "docs: add a clear README of what this repo is and how it works". It added an 11-line "CultureReset fork" banner at the top of ``README.rst``. No code, config or other files changed. This section replaces that banner.
+Branch ``claude/repo-code-analysis-y4n1k7`` has 1 commit (2026-09-29) with an earlier draft of a README-only change.
+
+**Last month (since 2026-11-07):** ``b597f87`` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use `upstream <https://github.com/home-assistant/core>`__. The upstream README follows unchanged.
 
 ----
 
